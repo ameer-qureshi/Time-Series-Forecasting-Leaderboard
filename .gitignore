@@ -1,0 +1,13 @@
+# Environment
+.venv/
+
+# Downloaded datasets (re-fetched by loaders)
+data/
+
+# Python bytecode
+__pycache__/
+*.pyc
+
+# Private: interviewer notes, CV text, source docs — never publish
+_private/
+CLAUDE.md

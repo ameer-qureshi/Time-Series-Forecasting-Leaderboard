@@ -1,0 +1,26 @@
+# Top-level dependencies (hand-written). Exact versions live in requirements.lock.
+# torch is NOT listed here: install the CPU-only build first:
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+
+# Models
+chronos-forecasting>=2.0
+statsforecast
+mlforecast
+lightgbm
+scikit-learn
+
+# Data
+datasetsforecast
+utilsforecast
+pandas
+pyarrow
+numpy
+
+# Analysis and plotting
+statsmodels
+matplotlib
+
+# Utilities
+psutil
+pyyaml
+pytest
