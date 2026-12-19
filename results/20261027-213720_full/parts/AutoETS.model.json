@@ -1,0 +1,9 @@
+{
+  "model": "AutoETS",
+  "family": "statistical",
+  "uncertainty": "native prediction intervals",
+  "n_jobs": 4,
+  "load_seconds": 0.033428900002036244,
+  "size_on_disk_mb": null,
+  "session": 1
+}

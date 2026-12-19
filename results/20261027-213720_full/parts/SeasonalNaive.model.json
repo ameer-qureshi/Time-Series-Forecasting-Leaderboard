@@ -1,0 +1,9 @@
+{
+  "model": "SeasonalNaive",
+  "family": "statistical",
+  "uncertainty": "native prediction intervals",
+  "n_jobs": 1,
+  "load_seconds": 0.0039773000025888905,
+  "size_on_disk_mb": null,
+  "session": 1
+}

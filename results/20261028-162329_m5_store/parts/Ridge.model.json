@@ -1,0 +1,9 @@
+{
+  "model": "Ridge",
+  "family": "ml",
+  "uncertainty": "split conformal: held-out horizon residuals, scaled per series, pooled across series",
+  "n_jobs": 4,
+  "load_seconds": 2.5999906938523054e-06,
+  "size_on_disk_mb": null,
+  "session": 1
+}

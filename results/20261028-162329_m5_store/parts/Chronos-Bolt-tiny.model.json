@@ -1,0 +1,9 @@
+{
+  "model": "Chronos-Bolt-tiny",
+  "family": "foundation",
+  "uncertainty": "native quantile output",
+  "n_jobs": 4,
+  "load_seconds": 0.21470670000417158,
+  "size_on_disk_mb": 33.02922248840332,
+  "session": 1
+}

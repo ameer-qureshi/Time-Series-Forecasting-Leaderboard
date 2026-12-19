@@ -1,0 +1,9 @@
+{
+  "model": "AutoARIMA",
+  "family": "statistical",
+  "uncertainty": "native prediction intervals",
+  "n_jobs": 4,
+  "load_seconds": 0.007206800000858493,
+  "size_on_disk_mb": null,
+  "session": 1
+}

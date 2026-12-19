@@ -1,0 +1,74 @@
+{
+  "config": {
+    "n_windows": 3,
+    "n_jobs": 4,
+    "n_jobs_override": {
+      "SeasonalNaive": 1,
+      "AutoTheta": 1
+    },
+    "datasets": [
+      "m4_monthly",
+      "m4_hourly",
+      "m5",
+      "tourism"
+    ],
+    "models": [
+      "SeasonalNaive",
+      "AutoETS",
+      "AutoTheta",
+      "Ridge",
+      "LightGBM",
+      "Chronos-Bolt-tiny",
+      "Chronos-Bolt-small",
+      "Chronos-2",
+      "AutoARIMA"
+    ],
+    "tag": "full"
+  },
+  "sessions": [
+    {
+      "started": "2026-10-27T21:37:20",
+      "hardware_at_start": {
+        "os": "Windows-10-10.0.26200-SP0",
+        "cpu": "11th Gen Intel(R) Core(TM) i7-1165G7 @ 2.80GHz",
+        "physical_cores": 4,
+        "logical_cores": 8,
+        "ram_total_gb": 15.7,
+        "ram_available_gb": 5.6,
+        "on_ac_power": true,
+        "python_version": "3.11.6",
+        "library_versions": {
+          "torch": "2.14.1+cpu",
+          "statsforecast": "2.1.1",
+          "mlforecast": "1.1.0",
+          "lightgbm": "4.7.0",
+          "chronos-forecasting": "2.3.2"
+        },
+        "torch_threads": 4
+      },
+      "git": {
+        "commit": "eb90fdcd74fe7eb6747e20cad1bb94350e838d23",
+        "uncommitted_changes": true
+      },
+      "finished": "2026-10-28T13:01:44",
+      "hardware_at_end": {
+        "os": "Windows-10-10.0.26200-SP0",
+        "cpu": "11th Gen Intel(R) Core(TM) i7-1165G7 @ 2.80GHz",
+        "physical_cores": 4,
+        "logical_cores": 8,
+        "ram_total_gb": 15.7,
+        "ram_available_gb": 6.2,
+        "on_ac_power": true,
+        "python_version": "3.11.6",
+        "library_versions": {
+          "torch": "2.14.1+cpu",
+          "statsforecast": "2.1.1",
+          "mlforecast": "1.1.0",
+          "lightgbm": "4.7.0",
+          "chronos-forecasting": "2.3.2"
+        },
+        "torch_threads": 4
+      }
+    }
+  ]
+}

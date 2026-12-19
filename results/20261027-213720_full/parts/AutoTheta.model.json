@@ -1,0 +1,9 @@
+{
+  "model": "AutoTheta",
+  "family": "statistical",
+  "uncertainty": "native prediction intervals",
+  "n_jobs": 1,
+  "load_seconds": 0.007571499998448417,
+  "size_on_disk_mb": null,
+  "session": 1
+}

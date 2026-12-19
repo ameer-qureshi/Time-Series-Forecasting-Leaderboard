@@ -1,0 +1,16 @@
+group,spearman_vs_overall,best_model
+seasonality low,0.88,Chronos-2
+seasonality medium,0.93,Chronos-2
+seasonality high,0.93,Chronos-2
+trend low,0.8,Chronos-2
+trend medium,0.88,Chronos-2
+trend high,0.88,AutoARIMA
+intermittency low,0.97,Chronos-2
+intermittency medium,0.85,Chronos-2
+intermittency high,0.75,Chronos-2
+length low,0.93,Chronos-2
+length medium,0.93,Chronos-2
+length high,0.9,Chronos-2
+noise low,0.85,AutoARIMA
+noise medium,0.9,Chronos-2
+noise high,0.75,Chronos-2

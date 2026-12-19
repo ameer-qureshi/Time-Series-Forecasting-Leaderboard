@@ -24,3 +24,4 @@ matplotlib
 psutil
 pyyaml
 pytest
+ipykernel  # run the exploration notebooks in VS Code

@@ -1,0 +1,18 @@
+n_windows: 3
+n_jobs: 4
+n_jobs_override:
+  SeasonalNaive: 1
+  AutoTheta: 1
+datasets:
+- m5_store
+models:
+- SeasonalNaive
+- AutoETS
+- AutoTheta
+- Ridge
+- LightGBM
+- Chronos-Bolt-tiny
+- Chronos-Bolt-small
+- Chronos-2
+- AutoARIMA
+tag: m5_store

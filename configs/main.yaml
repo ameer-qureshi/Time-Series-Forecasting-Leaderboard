@@ -1,0 +1,24 @@
+# Full benchmark: every model on every dataset under the same rolling-origin protocol.
+# Run plugged in, apps closed:  python -m fleader.runner --config configs/main.yaml
+n_windows: 3   # test windows per series; the cutoff moves forward by one horizon each time
+n_jobs: 4      # core budget for every model = physical cores of the benchmark laptop
+
+# Within that budget each model uses its faster setting. statsforecast starts worker processes on every call
+# (~12 s on Windows), which only pays off for heavy models. Measured with scripts/check_statsforecast_jobs.py.
+n_jobs_override:
+  SeasonalNaive: 1
+  AutoTheta: 1
+
+datasets: [m4_monthly, m4_hourly, m5, tourism]
+
+# run order: fast models first, AutoARIMA (several hours) last, so most of the leaderboard is saved early
+models:
+  - SeasonalNaive
+  - AutoETS
+  - AutoTheta
+  - Ridge
+  - LightGBM
+  - Chronos-Bolt-tiny
+  - Chronos-Bolt-small
+  - Chronos-2
+  - AutoARIMA

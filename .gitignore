@@ -2,7 +2,7 @@
 .venv/
 
 # Downloaded datasets (re-fetched by loaders)
-data/
+/data/
 
 # Python bytecode
 __pycache__/
@@ -10,4 +10,11 @@ __pycache__/
 
 # Private: interviewer notes, CV text, source docs — never publish
 _private/
+CLAUDE.md
+
+_private/
+.venv/
+data/
+logs/
+.pytest_cache/
 CLAUDE.md

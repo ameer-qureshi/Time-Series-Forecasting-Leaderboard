@@ -1,0 +1,10 @@
+model,family,uncertainty,n_jobs,load_seconds,size_on_disk_mb,session
+SeasonalNaive,statistical,native prediction intervals,1,0.0039773000025888905,,1
+AutoETS,statistical,native prediction intervals,4,0.033428900002036244,,1
+AutoTheta,statistical,native prediction intervals,1,0.007571499998448417,,1
+Ridge,ml,"split conformal: held-out horizon residuals, scaled per series, pooled across series",4,2.1000014385208488e-06,,1
+LightGBM,ml,"split conformal: held-out horizon residuals, scaled per series, pooled across series",4,1.8999999156221747e-06,,1
+Chronos-Bolt-tiny,foundation,native quantile output,4,0.20397679999587126,33.02922248840332,1
+Chronos-Bolt-small,foundation,native quantile output,4,0.2767788000055589,182.056547164917,1
+Chronos-2,foundation,native quantile output,4,0.4838321999995969,455.79989528656006,1
+AutoARIMA,statistical,native prediction intervals,4,0.007206800000858493,,1

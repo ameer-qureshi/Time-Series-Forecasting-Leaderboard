@@ -1,0 +1,9 @@
+{
+  "model": "LightGBM",
+  "family": "ml",
+  "uncertainty": "split conformal: held-out horizon residuals, scaled per series, pooled across series",
+  "n_jobs": 4,
+  "load_seconds": 5.4000120144337416e-06,
+  "size_on_disk_mb": null,
+  "session": 1
+}

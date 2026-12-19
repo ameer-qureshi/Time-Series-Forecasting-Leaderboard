@@ -1,0 +1,9 @@
+{
+  "model": "Chronos-2",
+  "family": "foundation",
+  "uncertainty": "native quantile output",
+  "n_jobs": 4,
+  "load_seconds": 0.4838321999995969,
+  "size_on_disk_mb": 455.79989528656006,
+  "session": 1
+}
